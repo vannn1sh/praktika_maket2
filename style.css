@@ -1,0 +1,1603 @@
+@font-face {
+    font-family: Inter;
+    src: url('fonts/Inter-VariableFont_opsz\,wght.ttf');
+}
+@font-face {
+    font-family: Montserrat;
+    src: url('fonts/Montserrat-VariableFont_wght.ttf');
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Inter;
+    list-style: none;
+    text-decoration: none;
+}
+body {
+    overflow-x: hidden;
+}
+.main-container {
+    width: 100%;
+    max-width: 1366px;
+    margin: 0 auto;
+    position: relative;
+    overflow-x: hidden;
+}
+
+.btn {
+    display: block;
+    text-align: center;
+    border-radius: 100px;
+    transition: opacity .1s linear;
+}
+.btn:hover {
+    cursor: pointer;
+    opacity: .7;
+}
+
+/*------шапка------*/
+
+.top-header, .top-footer {
+    padding: 17px 5.19% 18px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    row-gap: 10px;
+}
+
+.logo {
+    width: 100%;
+    max-width: 201px;
+}
+.logo-text {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: -2%;
+    text-align: center;
+    color: rgba(0, 0, 0, 0.7);
+}
+.logo-image {
+    background: url('img/logo.png');
+    background-size: 100%;
+    width: 100%;
+    max-width: 201px;
+    height: 62px;
+}
+.contact-info p {
+    font-size: 14px;
+    font-weight: 400;
+    color: #000000CC;
+    text-align: right;
+    margin-bottom: 8px;
+}
+.contact-info p:last-child {
+    margin-bottom: 0;
+}
+.top-header .contact-info p span, .burger-menu-opened .contact-info p span {
+    color: #212864;
+}
+.phone-numbers p {
+    font-size: 16px;
+    font-weight: 600;
+    color: #212864;
+    margin-bottom: 8px;
+}
+.header-buttons {
+    width: 100%;
+    max-width: 200px;
+    min-width: 135px;
+}
+.header-buttons .order-call {
+    height: 42px;
+    color: #212864;
+    border: 1px solid #212864;
+    text-transform: uppercase;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 42px;
+}
+.header-buttons .soc-icons {
+    margin-top: 8px;
+    display: flex;
+    justify-content: space-around;
+}
+.soc-icons a {
+    display: block;
+    width: 27px;
+    height: 27px;
+    background-size: cover;
+}
+.yt-icon {
+    background: url('img/youtube-icon.png');
+}
+.inst-icon {
+    background: url('img/instagram-icon.png');
+}
+.vk-icon {
+    background: url('img/vk-icon.png');
+}
+.wa-icon {
+    background: url('img/whatsapp-icon.png');
+}
+.tg-icon {
+    background: url('img/telegram-icon.png');
+}
+.burger-menu {
+    display: none;
+}
+.burger-menu-opened {
+    display: none;
+}
+
+
+.main-menu {
+    background: #15193D;
+    height: 57px;
+    padding: 0 90px;
+}
+.main-menu nav ul {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.main-menu nav ul li a {
+    font-size: 14px;
+    font-weight: 500;
+    color: #fff;
+    line-height: 57px ;
+}
+.main-menu nav ul li a:hover {
+    color: #ffffffab;
+}
+.main-menu nav ul li .active{
+    font-weight: 700;
+    color: #FFC239;
+}
+
+.sub-menu {
+    background: #8C93D1;
+}
+.sub-menu nav ul {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 45px;
+}
+.sub-menu nav ul li {
+    padding: 8px 5px 10px;
+    width: 100%;
+    text-align: center;
+    border-right: 1px solid rgba(255, 255, 255, 0.4);
+}
+.sub-menu nav ul li:hover {
+    background: #918cd1;
+    transition: background-color .1s linear;
+}
+.sub-menu nav ul li a{
+    display: block;
+    font-size: 14px;
+    font-weight: 700;
+    color: #fff;
+    
+}
+.sub-menu nav ul li:last-child {
+    border-right: none;
+}
+
+/*-------секция hero-------*/
+
+.hero {
+    width: 100%;
+    max-width: 1366px;
+    background: url('img/hero-bg.png');
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    padding-top: 68px;
+    padding-bottom: 161px;
+}
+.hero .container {
+    max-width: 875px;
+    margin: 0 89px 0;
+}
+.hero .container h1 {
+    font-size: 48px;
+    font-weight: 700;
+}
+.hero .container p {
+    max-width: 472px;
+    font-family: Montserrat;
+    font-size: 16px;
+    font-weight: 500;
+    color: #FFFFFFCC;
+    margin-top: 16px;
+}
+.hero .container .calculate-price {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    max-width: 311px;
+    margin-top: 46px;
+}
+.hero .container .calculate-price .calc-price-img {
+    width: 70px;
+    height: 70px;
+    background: url('img/arrow-in-circle.png');
+}
+.hero .container .calculate-price .calc-price-text {
+    font-size: 16px;
+    font-weight: 500;
+    color: #fff;
+}
+.hero .container .calculate-price .calc-price-text:hover {
+    text-decoration: underline;
+}
+
+/*-------секция offers-------*/
+
+.offers {
+    padding-bottom: 124px;
+}
+
+.offers h2 {
+    font-size: 42px;
+    font-weight: 700;
+    margin: 88px 83px 0;
+}
+
+.offers .offers-category {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 32px 83px 0;
+}
+.offers .offers-category .tab {
+    font-size: 20px;
+    font-weight: 600;
+    color: #212864;
+    min-height: 24px;
+    padding: 12px 35px;
+    background: #EEEEEE;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+.offers .offers-category .tab:first-child{
+    background: #FFC239;
+}
+
+.offers-slider {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 32px 47px;
+    overflow-x: auto;
+}
+.offers-slider .offers-slider-btn-left {
+    width: 13px;
+    height: 39px;
+    background: url('img/short-arrow-left.png');
+    background-position: center;
+    background-size: 100%;
+    background-repeat: no-repeat; 
+}
+
+.offers-slider .offers-slider-btn-right {
+    width: 13px;
+    height: 39px;
+    background: url('img/short-arrow-right.png');
+    background-position: center;
+    background-size: 100%;
+    background-repeat: no-repeat;
+}
+.offers-slider .offers-cards {
+    width: 100%;
+    max-width: 1200px;
+    display: flex;
+    justify-content: space-evenly;
+    gap: 10px;
+}
+.offers-cards .offer-card {
+    width: 100%;
+    max-width: 284px;
+    min-width: 284px;
+    border-radius: 10px;
+    box-shadow: 3px 4px 33px rgba(0, 0, 0, 0.15);
+}
+.offers-cards .offer-card .offer-card-image {
+    width: 100%;
+    height: 141px;
+    border-radius: 10px 10px 0 0;
+}
+.offers-cards .offer-card .img1 {
+    background: url('img/offers-card-image1.png');
+    background-size: 100%;
+    background-position: center;
+}
+.offers-cards .offer-card .img2 {
+    background: url('img/offers-card-image2.png');
+    background-size: 100%;
+    background-position: center;
+}
+.offers-cards .offer-card .img3 {
+    background: url('img/offers-card-image3.png');
+    background-size: 100%;
+    background-position: center;
+}
+.offers-cards .offer-card .img4 {
+    background: url('img/offers-card-image4.png');
+    background-size: 100%;
+    background-position: center;
+}
+
+.offers-cards .offer-card .offer-card-details {
+    padding: 18px 21px 35px;
+}
+.offers-cards .offer-card h4 {
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 19px;
+}
+.offers-cards .offer-card .specs {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-top: 17px;
+    font-size: 12px;
+    font-weight: 400;
+    color: #00000099;
+}
+.offers-cards .offer-card .specs .spec-item {
+    display: flex;
+    justify-content: space-between;
+}
+.offers-cards .offer-card .price {
+    font-size: 22px;
+    font-weight: 700;
+    margin-top: 28px;
+}
+
+.see-all-projects {
+    display: block;
+    font-size: 16px;
+    font-weight: 500;
+    color: #fff;
+    max-width: 210px;
+    padding: 20px 50px;
+    background: #353D83;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    margin: 0 auto;
+}
+
+/*-------секция credit-matcapital-------*/
+
+.credit-matcapital {
+    position: relative;
+    width: 100%;
+    max-width: 1366px;
+    overflow: hidden;
+}
+.credit-matcapital-slider {
+    width: 200%;
+    display: flex;
+    transition: transform 1s ease;
+}
+.credit, .matcapital {
+    display: flex;
+    width: 100%;
+    max-width: 1366px;
+    min-width: 375px;
+}
+.credit-image, .matcapital-image {
+    width: 100%;
+    max-width: 694px;
+    height: 461px;
+}
+.credit-image {
+    background: url('img/credit-image.png');
+    background-size: cover;
+    background-position: center;
+}
+.matcapital-image {
+    background: url('img/mat-capital.png');
+    background-size: cover;
+    background-position: center;
+}
+.credit-content, .matcapital-content {
+    width: 100%;
+    max-width: 550px;
+    background: #F1F1F6;
+    padding: 79px 62px 48px;
+}
+.credit-content h2, .matcapital-content h2 {
+    font-size: 38px;
+    font-weight: 400;
+    line-height: 42px;
+}
+.credit-content h2 span, .matcapital-content h2 span {
+    font-weight: 600;
+}
+.credit-content .credit-btn-bank-logo {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 52px;
+}
+.credit-content .credit-btn-bank-logo .btn-credit-matcapital-app {
+    margin-top: 0;
+}
+.credit-content .credit-btn-bank-logo .bank-logo {
+    width: 220px;
+    height: 108px;
+    background: url('img/pochta-bank-logo.png');
+    background-size: cover;
+}
+.btn-credit-matcapital-app {
+    width: 141px;
+    padding: 51px 0;
+    border: 1px solid #D79500;
+    font-size: 16px;
+    font-weight: 700;
+    color: #212864;
+    margin-top: 52px;
+}
+.credit-mat-slider-arrows {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    position: absolute;
+    bottom: 48px;
+    right: 78px;
+}
+.credit-mat-slider-arrows .arrow-left {
+    width: 40px;
+    height: 12px;
+    background: url('img/long-arrow-left.png');
+    background-size: cover;
+}
+.credit-mat-slider-arrows p {
+    font-size: 16px;
+    font-weight: 700;
+}
+.credit-mat-slider-arrows .arrow-right {
+    width: 40px;
+    height: 12px;
+    background: url('img/long-arrow-right.png');
+    background-size: cover;
+}
+.credit-mat-slider-arrows div:not(.active-arrow) {
+    opacity: .2;
+}
+.credit-mat-slider-arrows .active-arrow:hover {
+    cursor: pointer;
+}
+
+/*-------секция advantages-------*/
+
+.advantages-subscribe {
+    background: url('img/advantages-background.png');
+    background-size: cover;
+    background-blend-mode: multiply;
+}
+.advantages {
+    background-color: #F6F6F9CC;
+    padding: 84px 27px 92px;
+}
+.advantages h2 {
+    margin: 0 auto;
+    max-width: 1200px;
+    font-size: 42px;
+    font-weight: 700;
+    color: #202020;
+}
+.advantages .advantages-container {
+    margin: 51px auto 0;
+    max-width: 1200px;
+    display: grid;
+    grid-auto-flow: column;
+    grid-template-columns: auto auto;
+    grid-template-rows: auto auto auto auto;
+    row-gap: 15px;
+    column-gap: 20px;
+}
+.advantages .advantages-container .advantage-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 20px;
+    max-width: 590px;
+    min-height: 146px;
+    background: rgba(255, 255, 255, 0.95);
+    box-shadow: 2px 4px 13px rgba(0, 0, 0, 0.15);
+}
+.advantages .advantages-container .advantage-card .advantage-text {
+    padding: 36px 0 21px 44px;
+    align-self: flex-start;
+}
+.advantages .advantages-container .advantage-card .advantage-text h4 {
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 21px;
+}
+.advantages .advantages-container .advantage-card .advantage-text p {
+    margin-top: 17px;
+    font-family: Montserrat;
+    font-size: 14px;
+    font-weight: 400;
+    color: #00000099;
+}
+
+.advantages .advantages-container .advantage-card .advantage-image {
+    min-width: 100px;
+    height: 100px;
+    margin: 0 25px;
+}
+.advantages .advantages-container .advantage-card .img1 {
+    background: url('img/advantages-icons/icon1.png');
+}
+.advantages .advantages-container .advantage-card .img2 {
+    background: url('img/advantages-icons/icon2.png');
+}
+.advantages .advantages-container .advantage-card .img3 {
+    background: url('img/advantages-icons/icon3.png');
+}
+.advantages .advantages-container .advantage-card .img4 {
+    background: url('img/advantages-icons/icon4.png');
+}
+.advantages .advantages-container .advantage-card .img5 {
+    background: url('img/advantages-icons/icon5.png');
+}
+.advantages .advantages-container .advantage-card .img6 {
+    background: url('img/advantages-icons/icon6.png');
+}
+.advantages .advantages-container .advantage-card .img7 {
+    background: url('img/advantages-icons/icon7.png');
+}
+.advantages .advantages-container .advantage-card .img8 {
+    background: url('img/advantages-icons/icon8.png');
+}
+
+/*-------секция subscribe-------*/
+
+.subscribe {
+    background-color: #F6F6F9E5;
+    backdrop-filter: blur(8px);
+    padding: 111px 27px 132px;
+}
+.subscribe-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 auto; 
+    max-width: 1200px;
+}
+.subscribe-container .text h2 {
+    font-size: 30px;
+    font-weight: 400;
+    max-width: 609px;
+}
+.subscribe-container .text h2 span {
+    font-weight: 700;
+}
+.subscribe-container .text p {
+    font-family: Montserrat;
+    font-size: 14px;
+    font-weight: 400;
+    color: #00000099;
+    margin-top: 28px;
+    max-width: 488px;
+}
+.btn-area {
+    padding: 0 56px;
+}
+.btn-area a {
+    width: max-content;
+    max-width: 414px;
+    font-size: 16px;
+    font-weight: 700;
+    color: #fff;
+    text-transform: uppercase;
+    padding: 23px 43px;
+    background: #353D83;
+}
+
+/*-------секция custom-build-------*/
+.custom-build {
+    padding: 179px 27px 172px;
+    position: relative;
+}
+
+.custom-build-container {
+    display: flex;
+    gap: 53px;
+    margin: 0 auto;
+    max-width: 1200px;
+}
+.custom-build-container .custom-build-image {
+    min-width: 578px;
+    height: 388px;
+    background: url('img/custom-build-image.png');
+    background-position: center;
+    background-size: cover;
+}
+.custom-build-container .custom-build-text {
+    max-width: 493px;
+    position: relative;
+}
+.custom-build-container .custom-build-text h2 {
+    font-size: 30px;
+    font-weight: 400;
+}
+.custom-build-container .custom-build-text h2 span {
+    font-weight: 700;
+}
+.custom-build-container .custom-build-text p {
+    font-size: 16px;
+    font-weight: 400;
+    opacity: .6;
+    margin-top: 26px;
+}
+.custom-build a {
+    position: absolute;
+    right: 153px;
+    bottom: 96px;
+    display: block;
+    width: 141px;
+    padding: 51px 0;
+    border: 1px solid #D79500;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 700;
+    color: #000;
+    margin-top: 45px;
+}
+
+/*-------секция reviews-------*/
+:root {
+    --width-slide: 559px;
+}
+
+.reviews {
+    position: relative;
+    background-color: #F1F1F6;
+    height: 768px;
+    overflow: hidden;
+} 
+.reviews .reviews-slider {
+    width: calc(var(--width-slide) * 3 + 507px);
+    display: flex;
+    gap: 169px;
+    margin: 0 calc((100% - var(--width-slide)) / 2);
+    transform: translateX(-33.3333%);
+    transition: transform 1s ease;
+}
+.reviews .reviews-slider .slide {
+    width: var(--width-slide);
+    height: fit-content;
+    background: #fff;
+    padding: 103px 0 46px;
+    border-radius: 0 0 15px 15px;
+    box-shadow: 2px 8px 26px rgba(0, 0, 0, 0.1);
+    opacity: 0.6;
+    transition: all 1s ease;
+}
+.reviews .reviews-slider .slide h3 {
+    font-size: 22px;
+    font-weight: 700;
+    text-align: center;
+}
+.reviews .reviews-slider .slide .rating {
+    width: fit-content;
+    display: flex;
+    margin: 15px auto 0;
+}
+.reviews .reviews-slider .slide .rating .star {
+    width: 24px;
+    height: 24px;
+    background: url('img/star.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 90%;
+}
+.reviews .reviews-slider .slide .review-text p {
+    font-family: Montserrat;
+    font-size: 16px;
+    font-weight: 400;
+    color: #333333;
+    margin: 36px 62px 0;
+}
+.reviews .reviews-slider .slide .review-footer {
+    margin-top: 40px;
+}
+.reviews .reviews-slider .slide .review-footer .divider {
+    margin: 0 auto;
+    width: 6.5%;
+    height: 2px;
+    background-color: #FFC23999;
+    border-radius: 1px;
+}
+.reviews .reviews-slider .slide .review-footer p {
+    font-size: 14px;
+    font-weight: 300;
+    margin-top: 34px;
+    text-align: center;
+    color: #00000099;
+}
+
+.reviews .reviews-slider .active {
+    padding-top: 179px;
+    padding-bottom: 90px;
+    opacity: 1;
+}
+
+.reviews h2 {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 72px;
+    font-size: 16px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #808080;
+}
+.reviews h2::before, .reviews h2::after {
+    content: "•";
+    position: absolute;
+    top: 40%;
+    transform: translateY(-50%);
+}
+.reviews h2::before {
+    left: -20px;
+}
+
+.reviews h2::after {
+    right: -20px;
+}
+.reviews .reviews-slider-btns {
+    display: flex;
+    justify-content: space-between;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translateX(-50%) translateY(-50%);
+    width: 756px;
+}
+.reviews .reviews-slider-btns div {
+    width: 28px;
+    height: 75px;
+}
+.reviews .reviews-slider-btns div:hover {
+    cursor: pointer;
+}
+.reviews .reviews-slider-btn-prev {
+    background: url('img/reviews-arrow-left.png');
+    background-size: 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.reviews .reviews-slider-btn-next {
+    background: url('img/reviews-arrow-right.png');
+    background-size: 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/*-------секция contact-------*/
+
+.contacts {
+    background: url('img/map.png');
+    background-size: cover;
+    background-blend-mode: multiply;
+    background-position-x: right;
+    height: 768px;
+    position: relative;
+}
+.contact-content {
+    max-width: 444px;
+    background-color: #FFFFFFB2;
+    backdrop-filter: blur(4px);
+    padding: 92px 73px 72px 64px;
+    border-radius: 0 0 20px 20px;
+    margin: 0 47% 0 8.93%;
+}
+.contact-content h2 {
+    font-size: 42px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+.contact-content .contact-section1 {
+    margin-top: 34px;
+}
+.contact-content .contact-section1 p {
+    font-size: 16px;
+    font-weight: 400;   
+    margin-bottom: 9px;
+    color: #000000CC;
+}
+.contact-content .contact-section2 {
+    margin-top: 53px;
+}
+.contact-content .contact-section1 h3, .contact-content .contact-section2 h3 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+.contact-section2-cont {
+    margin-top: 15px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    column-gap: 10px;
+    row-gap: 50px;
+    align-items: center;
+}
+.contact-content .contact-section2 .contact-section2-cont .phone-numbers p {
+    color: #000;
+}
+.contact-content .contact-section2 .contact-section2-cont .internet-contact p {
+    font-family: Montserrat;
+    font-size: 16px;
+    font-weight: 500;
+}
+.contact-content .contact-section2 .contact-section2-cont .internet-contact .soc-icons {
+    display: flex;
+    width: 204.27px;
+    justify-content: space-between;
+    margin-top: 13.73px;
+}
+.contact-content .contact-section2 .contact-section2-cont .internet-contact .soc-icons a {
+    width: 32.27px;
+    height: 32.27px;
+}
+.contact-content .question {
+    max-width: 142px;
+    background-color: #FFC239;
+    padding: 18px 54px;
+    font-size: 16px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #212864;
+    margin-top: 68px;
+    box-shadow: 0 4px 6px #0000001A;
+}
+.contacts .placemark {
+    width: 66px;
+    height: 84px;
+    background: url('img/placemark-on-map.png');
+    background-size: cover;
+    position: absolute;
+    right: 276px; 
+    top: 280px;
+}
+
+/*-------секция contact-------*/
+
+footer {
+    background-color: #22242E;
+    color: #FFFFFF;
+    padding-top: 64px;
+}
+.top-footer {
+    padding-top: 0;
+    padding-bottom: 0;
+}
+.top-footer .logo .logo-text {
+    font-weight: 500;
+    color: #FFFFFF66;
+    letter-spacing: 2%;
+}
+.top-footer .contact-info p {
+    color: #FFFFFFCC;
+    text-align: left;
+}
+.top-footer .contact-info p span {
+    color: #FFF;
+}
+.top-footer .phone-numbers p {
+    color: #FFFFFF;
+    font-weight: 700;
+}
+.top-footer .footer-contacts p {
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+.top-footer .footer-contacts .soc-icons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 18.85px;
+}
+.top-footer .footer-contacts .soc-icons a {
+    width: 35.15px;
+    height: 35.15px;
+}
+.top-footer .footer-buttons {
+    display: none;
+}
+
+.main-footer {
+    margin: 76px auto 80px;
+    max-width: 1250px;
+    border-top: 1px solid #FFFFFF66;
+    padding: 40px 15px 0;
+}
+.main-footer .footer-menu {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin: 0 auto;
+    gap: 50px;
+}
+.main-footer .footer-menu h4 {
+    font-size: 18px;
+    font-weight: 600;
+}
+.main-footer .footer-menu .menu-column ul {
+    margin-top: 29px;
+    font-size: 14px;
+}
+.main-footer .footer-menu .menu-column ul li {
+    margin-bottom: 18px;
+}
+.main-footer .footer-menu .menu-column ul li:last-child {
+    margin-bottom: 0;
+}
+.main-footer .footer-menu .menu-column ul li a {
+    font-family: Montserrat;
+    color: #fff;
+    font-weight: 500;
+}
+.footer-buttons {
+    max-width: 250px;
+}
+.main-footer .footer-buttons a, .top-footer .footer-buttons a {
+    padding: 18px 22px;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 19px;
+    color: #FFC239;
+    margin-bottom: 14px;
+    border: 1px #FFC239 solid;
+}
+.main-footer .footer-buttons a:last-child {
+    margin-bottom: 0;
+}
+
+.footer-copyright {
+    padding: 17px 52px 24px;
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid #FFFFFF66;
+}
+.footer-copyright .footer-links {
+    display: flex;
+    gap: 32px;
+}
+.footer-copyright p, .footer-copyright .footer-links a {
+    font-family: Montserrat;
+    font-size: 14px;
+    font-weight: 400;
+    color: #FFFFFF;
+    opacity: .4;
+}
+
+/*----------медиа запросы----------*/
+
+@media screen and (max-width: 1023px ) {
+
+    /*------------секция header-------------*/
+    .top-header {
+        align-items: center;
+    }
+    .logo {
+        max-width: 144px;
+    }
+    .top-header .logo .logo-text, .top-burger .logo .logo-text {
+        font-size: 10px;
+    }
+    .top-header .logo .logo-image, .top-burger .logo .logo-image {
+        height: 44px;
+    }
+    .top-header div:nth-child(n + 2):nth-child(-n + 4):not(.logo-image) {
+        display: none;
+    }
+    .burger-menu { 
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        width: 50px;
+        height: 23px;
+    }
+    .burger-menu:hover {
+        cursor: pointer;
+    }
+    .burger-menu span {
+        height: 3px;
+        border-radius: 1.5px;
+        background: #353D83;
+    }
+    .burger-menu span:nth-child(2) {
+        width: 42px;
+        margin-left: 8px;
+    }
+    .main-menu {
+        padding: 0 8.78%;
+    }
+
+    .burger-menu-opened {
+        display: flex;
+        flex-direction: column;
+        align-items: end;
+        z-index: 2;
+        gap: 30px;
+        width: 300px;
+        position: absolute;
+        right: 0;
+        top: 0;
+        translate: 100% 0;
+        background: #ffffffe1;
+        backdrop-filter: blur(10px);
+        padding: 30px 5.19% 20px;
+        border-bottom-left-radius: 30px;
+        transition: translate 0.5s ease, transform 0s linear;
+    }
+    .b-m-show {
+        translate: 0 0;
+    }
+    .burger-menu-opened .top-burger {
+        width: 100%;
+        display: flex;
+        justify-content: end;
+        align-items: center;
+    }
+    .burger-menu-opened .top-burger .logo {
+        display: none;
+    }
+    .burger-menu-opened .top-burger .close-btn {
+        width: 25px;
+        height: 25px;
+        background: url('img/close-btn.png');
+        background-size: cover;
+    }
+    .burger-menu-opened .top-burger .close-btn:hover {
+        cursor: pointer;
+    }
+    .burger-menu-opened .burger-nav nav ul li {
+        margin-bottom: 24px;
+        text-align: right;
+    }
+    .burger-menu-opened .burger-nav nav ul li:last-child {
+        margin-bottom: 0;
+    }
+    .burger-menu-opened .burger-nav nav ul li a {
+        font-size: 20px;
+        font-weight: 700;
+        color: #212864;
+    }
+    .burger-menu-opened .divider {
+        width: 39px;
+        height: 3px;
+        background: #FFC239;
+    }
+    .burger-menu-opened .burger-nav, .burger-menu-opened .divider {
+        display: none;
+    }
+
+    /*------------секция hero-------------*/
+
+    .hero .container h1 {
+        font-size: 42px;
+    }
+
+    /*------------секция credit-matcapital-------------*/
+
+    .credit-content, .matcapital-content {
+        padding: 79px 31px 48px;
+    }
+    .credit-content h2, .matcapital-content h2 {
+        font-size: 36px;
+    }
+    .credit-content .btn-credit-matcapital-app, .matcapital-content .btn-credit-matcapital-app {
+        width: 100px;
+        padding: 30px 0;
+    }
+    .credit-content .credit-btn-bank-logo .bank-logo {
+        height: 100px;
+        width: 208px;
+        background-size: 100%;
+    }
+
+    /*--------секция advantages-subscribe--------*/
+
+    .btn-area {
+        padding-right: 0;
+    }
+    .btn-area a {
+        max-width: 270px;
+    }
+
+    /*------------секция custom-build-------------*/
+
+    .custom-build {
+        background: url('img/custom-build-image.png');
+        background-size: cover;
+        background-blend-mode: multiply;
+        padding-top: 123px;
+    }
+    .custom-build::before {
+        content: '';
+        display: block;
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        background-color: #ffffffc2;
+        backdrop-filter: blur(15px);
+    }
+    .custom-build-container .custom-build-image {
+        display: none;
+    }
+    .custom-build a {
+        right: 72px;
+        bottom: 50%;
+        transform: translateY(50%);
+        background: radial-gradient(circle, rgba(255, 255, 255, 0.863) 20%, #d7960013);
+    }
+
+    /*------------секция contacts-------------*/
+
+    .contacts {
+        position: relative;
+        height: 1024px;
+        background-position: 90% -270px;
+    }
+    .contact-content {
+        position: absolute;
+        bottom: 0;
+        width: calc(100% - 50px);
+        max-width: none;
+        margin: 0;
+        padding: 73px 0 97px 50px;
+        border-radius: 20px 20px 0 0;
+    }
+    .contact-content .contact-section2-cont {
+        justify-content: flex-start;
+        gap: 83px;
+    }
+
+    .contacts .placemark {
+        top: 140px;
+    }
+
+    /*------------footer-------------*/
+
+    .top-footer div:first-child {
+        display: none;
+    }
+    .footer-buttons {
+        width: 100%;
+        max-width: 500px;
+        margin: 0 auto;
+    }
+    .footer-copyright {
+        flex-direction: column-reverse;
+        row-gap: 10px;
+    }
+}
+
+
+
+@media screen and (max-width: 809px ) {
+    /*------------header-------------*/
+
+    .main-menu, .sub-menu {
+        display: none;
+    }
+    .burger-menu-opened .burger-nav, .burger-menu-opened .divider {
+        display: block;
+    }
+
+    /*------------секция hero-------------*/
+    .hero {
+        padding-top: 125px;
+        background-position-x: 45%;
+    }
+    .hero .container {
+        margin: 0 28px;
+    }
+    .hero .container h1 {
+        font-size: 34px;
+        line-height: 40px;
+    }
+    .hero .container p {
+        font-size: 14px;
+    }
+    .hero .container .calculate-price {
+        margin-top: 128px;
+    }
+    .hero .container .calculate-price .calc-price-img {
+        width: 57px;
+        height: 57px;
+        background-size: cover;
+    }
+    .hero .container .calculate-price .calc-price-text {
+        font-size: 14px;
+        font-weight: 700;
+    }
+
+    /*------------секция offers-------------*/
+    .offers {
+        padding-bottom: 133px;
+    }
+    .offers h2 {
+        margin: 64px 32px 0 28px;
+        font-size: 36px;
+        line-height: 36px;
+    }
+    .offers .offers-category {
+        margin: 32px 28px 0;
+        column-gap: 5px;
+        row-gap: 13px;
+    }
+    .offers .offers-category .tab {
+        font-size: 16px;
+    }
+    .offers-slider {
+        padding: 35px 28px 43px;
+    }
+    .see-all-projects {
+        padding: 20px 45px;
+    }
+
+    /*------------секция credit-matcapital-------------*/
+
+    .matcapital-image, .credit-image {
+        display: none;
+    }
+    .matcapital-content {
+        background: url('img/mat-capital.png');
+        background-size: cover;
+    }
+    .credit-content {
+        background: url('img/credit-image.png');
+        background-size: cover;
+    }
+
+    .credit-content, .matcapital-content {
+        position: relative;
+        max-width: 100%;
+        padding: 91px 27px 130px;
+        background-position-x: 45%;
+        z-index: -2;
+    }
+    .credit-content::before, .matcapital-content::before {
+        content: '';
+        display: block;
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        background-color: #ffffff;
+        opacity: 50%;
+        z-index: -1;
+    }
+    .matcapital-content .btn-credit-matcapital-app {
+        position: absolute;
+        bottom: 130px;
+        right: 26px;
+        margin: 0;
+    }
+    .credit-content .btn-credit-matcapital-app, .matcapital-content .btn-credit-matcapital-app {
+        width: 135px;
+        padding: 48px 0;
+        background-color: #FFFFFFCC;
+    }
+    .credit-content .credit-btn-bank-logo {
+        align-items: end;
+        flex-direction: column-reverse;
+        gap: 30px;
+        margin-top: 200px;
+    }
+    .credit-content h2, .matcapital-content h2 {
+        font-size: 36px;
+        line-height: 36px;
+    }
+
+    .credit-mat-slider-arrows {
+        right: auto;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    /*---------секция advantages-------------*/
+
+    .advantages {
+        padding: 72px 27px 66px;
+    }
+    .advantages h2 {
+        font-size: 36px;
+        line-height: 35px;
+    }
+    .advantages .advantages-container {
+        margin-top: 43px;
+        grid-template-columns: 100% 100%;
+        column-gap: 27px;
+        max-width: none;
+    }
+    .advantages .advantages-container .advantage-card {
+        width: 100%;
+        flex-direction: column-reverse;
+        margin: 0 auto;
+        padding-top: 23px;
+    }
+    .advantages .advantages-container .advantage-card .advantage-text {
+        padding: 13px 15px 30px;
+        text-align: center;
+        align-self: center;
+    }
+    .advantages .advantages-container .advantage-card .advantage-text h4 {
+        font-size: 19px;
+    }
+    .advantages .advantages-container .advantage-card .advantage-text p {
+        font-size: 12px;
+        margin-top: 11px;
+    }
+
+    .advantages-btns {
+        display: flex;
+        justify-content: space-between;
+        margin: 43px 100px 0;
+    }
+    .advantages-btns div {
+        width: 19px;
+        height: 40px;
+    }
+    .advantages-btns div:hover {
+        cursor: pointer;
+    }
+    .advantages-btns .advantages-btn-left {
+        background: url('img/advantages-btn-left.png');
+    }
+    .advantages-btns .advantages-btn-right {
+        background: url('img/advantages-btn-right.png');
+    }    
+
+    /*-------секция advantages-------*/
+
+    .advantages-subscribe .subscribe {
+        padding: 112px 27px 155px;
+    }
+    .subscribe-container {
+        flex-wrap: wrap;
+        row-gap: 122px;
+    }
+    .subscribe-container .text h2 {
+        font-size: 26px;
+        line-height: 30px;
+    }
+    .subscribe-container .text p {
+        margin-top: 30px;
+    }
+    .btn-area {
+        padding: 0;
+    }
+    .btn-area a {
+        width: calc(100% - 86px);
+        max-width: none;
+    }
+
+    .advantages-container .column1 {
+        order: 0;
+    }
+    .advantages-container .column2 {
+        order: 2;
+    }
+
+
+    /*-------секция custom-build-------*/
+
+    .custom-build {
+        background: #fff;
+        padding: 123px 27px 146px;
+        display: flex;
+        flex-direction: column;
+    }
+    .custom-build::before {
+        display: none;
+    }
+    .custom-build-container .custom-build-text h2 {
+        font-size: 26px;
+        line-height: 30px;
+    }
+    .custom-build-container .custom-build-text p {
+        font-size: 14px;
+        margin-top: 32px;
+    }
+    .custom-build a {
+        align-self: flex-end;
+        position: static;
+        transform: none;
+        margin-top: 54px;
+    }
+
+    /*-------секция reviews-------*/
+
+    :root {
+        --width-slide: 400px;
+    }
+    .reviews {
+        height: 812px;
+    }
+    .reviews .reviews-slider .slide {
+        padding-bottom: 61px;
+    }
+    .reviews .reviews-slider .active {
+        padding-top: 143px;
+    }
+    .reviews .reviews-slider .slide h3 {
+        font-size: 20px;
+    }
+    .reviews .reviews-slider .slide .rating {
+        margin-top: 12.43px;        
+    }
+    .reviews .reviews-slider .slide .rating .star {
+        width: 13.31px;
+        height: 13.57px;
+    }
+    .reviews .reviews-slider .slide .review-text p {
+        margin: 42px 30px 0;
+        font-size: 14px;
+    }
+    .reviews .reviews-slider .slide .review-footer {
+        margin-top: 57px;
+    }
+    .reviews .reviews-slider .slide .review-footer p {
+        margin-top: 20.29px;
+    }
+    .reviews .reviews-slider-btns {
+        width: 506px;
+    }
+
+    /*-------секция contacts-------*/
+
+    .contacts {
+        height: 1281px;
+    }
+    .contact-content {
+        padding: 73px 31px 97px;
+    }
+    .contact-content h2 {
+        font-size: 38px;
+    }
+    .contact-content .contact-section2 {
+        margin-top: 39px;
+    }
+    .contact-content .contact-section2 .contact-section2-cont .phone-numbers p {
+        font-weight: 500;
+    }
+    .contact-content .contact-section2-cont {
+        row-gap: 50px;
+    }
+    .contact-content .question {
+        margin: 90px 7px 0;
+        width: calc(100% - 176px);
+        max-width: none;
+        padding: 20px 79px;
+    }
+
+    /*-------footer-------*/
+
+    footer {
+        padding-top: 70px;
+    }
+    .top-footer {
+        flex-direction: column;
+        align-items: center;
+        gap: 50px;
+        padding: 0 9% 0;
+    }
+    .top-footer .contact-info p {
+        text-align: center;
+    }
+    .top-footer .footer-buttons {
+        display: block;
+    }
+    .top-footer .footer-buttons a {
+        padding: 16px 21px;
+    }
+    .main-footer {
+        margin-top: 42px;
+        margin-bottom: 102px;
+        padding: 53px 30px 0;
+    }
+    .main-footer .footer-buttons {
+        display: none;
+    }
+    .main-footer .footer-menu {
+        justify-content: space-evenly;
+    }
+    .main-footer .footer-menu h4 {
+        font-size: 20px;
+    }
+    .footer-copyright {
+        gap: 34px;
+        padding: 29px 52px 36px;
+    }
+    .footer-copyright .footer-links {
+        flex-direction: column;
+        gap: 9px;
+    }
+    .footer-copyright .footer-links a, .footer-copyright p {
+        text-align: center;
+    }
+}
+
+@media screen and (max-width: 559px) {
+    
+    .top-header {
+        padding: 30px 27px 16px;
+    }
+    .burger-menu {
+        width: 34px;
+        height: 18px;
+    }
+    .burger-menu span {
+        height: 2px;
+        border-radius: 1px;
+    }
+    .burger-menu span:nth-child(2) {
+        width: 26px;
+    }
+
+    .burger-menu-opened {
+        width: calc(100% - 50px);
+        padding: 30px 25px 52px;
+        align-items: start;
+        translate: 0 -100%;
+        transition: translate 0s linear, transform .5s ease;
+        background: #fff;
+        border-radius: 0;
+    }
+    .burger-menu-opened .top-burger {
+        justify-content: space-between;
+    }
+    .burger-menu-opened .top-burger .logo {
+        display: block;
+    }
+    .burger-menu-opened .burger-nav {
+        margin: 26px 11px 0;
+    }
+    .burger-menu-opened .divider, .burger-menu-opened .contact-info, .burger-menu-opened .phone-numbers, .burger-menu-opened .header-buttons {
+        margin-left: 11px;
+    }
+    .burger-menu-opened .burger-nav nav ul li, .burger-menu-opened .contact-info p {
+        text-align: left;
+    }
+    .b-m-show {
+        transform: translateY(100%);
+    }
+
+    /*----секция reviews-----*/
+
+    :root {
+        --width-slide: 320px;
+    }
+    .reviews .reviews-slider-btns {
+        width: 320px;
+        top: 735px;
+    }
+
+    /*----------footer------------*/
+    .main-footer .footer-menu {
+        flex-direction: column;
+    }
+    .main-footer .footer-menu .menu-column h4 {
+        text-align: center;
+    }
+    .main-footer .footer-menu .menu-column ul li {
+        text-align: center;
+    }
+}
+
